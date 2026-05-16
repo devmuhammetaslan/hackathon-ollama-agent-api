@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Muhammet Aslan\\Desktop\\hackathon-ollama-agent-api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B89895A-77E9-1ED1-01AA-37E1B5A204BD}|Hackathon.Api.csproj|c:\\users\\muhammet aslan\\desktop\\hackathon-ollama-agent-api\\hackathon.api\\hackathon.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6B89895A-77E9-1ED1-01AA-37E1B5A204BD}|Hackathon.Api.csproj|solutionrelative:hackathon.api\\hackathon.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Hackathon.Api",
+              "DocumentMoniker": "C:\\Users\\Muhammet Aslan\\Desktop\\hackathon-ollama-agent-api\\Hackathon.Api\\Hackathon.Api.csproj",
+              "RelativeDocumentMoniker": "Hackathon.Api\\Hackathon.Api.csproj",
+              "ToolTip": "C:\\Users\\Muhammet Aslan\\Desktop\\hackathon-ollama-agent-api\\Hackathon.Api\\Hackathon.Api.csproj",
+              "RelativeToolTip": "Hackathon.Api\\Hackathon.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T10:13:52.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
